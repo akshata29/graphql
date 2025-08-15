@@ -1,32 +1,61 @@
-Contoso Outdoors - Analytical Application powered by Microsoft Fabric
+Contoso Outdoors – Analytics with Microsoft Fabric (GraphQL + React)
 
-Overview
-- Mirrors the blog: https://blog.fabric.microsoft.com/en-US/blog/building-an-analytical-web-application-with-microsoft-fabric/
-- Artifacts delivered:
-  - data/: synthetic generator for reviews.csv and sales.csv
-  - fabric/: SQL DDL for Silver/Gold, UDF code, Notebook, Pipeline spec, GraphQL schema and sample queries, RUNBOOK.md
-  - retail-fabric-app-frontend/: React + Vite + Tailwind + shadcn/ui frontend with Apollo Client. Uses env var VITE_GRAPHQL_ENDPOINT to call Fabric API for GraphQL; falls back to mock data if not set.
+This repository contains an end-to-end sample that ingests and prepares retail data in Microsoft Fabric and exposes it through Fabric API for GraphQL, with a modern React dashboard frontend.
 
-Quick start (local mock demo)
-1) Generate synthetic data
-   - python3 data/generator.py
-2) Frontend
-   - cd frontend
-   - cp .env.example .env   (leave endpoint empty to use mock data)
-   - npm install
-   - npm run dev
-   - Open http://localhost:5173 (local only; for deployment, set VITE_GRAPHQL_ENDPOINT)
+Architecture
+![Architecture](./docs/architecture.png)
 
-Fabric setup
-- Follow fabric/RUNBOOK.md step-by-step to create:
-  - Bronze Lakehouse (RetailSalesLakehouse)
-  - Silver Warehouse (SalesSilver)
-  - Gold Warehouse (SalesGold)
-  - UDFs remove_missing_values, compute_sentiment
-  - Notebook clean_and_ingest_reviews
-  - Data Pipeline RetailReviewsPipeline
-  - Fabric API for GraphQL with queries: topProducts, bottomProducts, reviews
-- Then update retail-fabric-app-frontend/.env with VITE_GRAPHQL_ENDPOINT and rebuild the frontend.
+Contents
+- data/: Synthetic generator for reviews.csv and sales.csv
+- fabric/: SQL DDL (Silver/Gold), UDFs, Notebook, Pipeline, GraphQL schema and sample queries, RUNBOOK.md
+- backend/: FastAPI dev server with a Fabric token helper endpoint for local auth
+- frontend/: React + Vite + Tailwind + shadcn/ui + Apollo Client dashboard
 
-Optional
-- If browser access to Fabric GraphQL is blocked by CORS/policy, add a proxy in retail-fabric-app-backend to forward requests server-side.
+Key features
+- GraphQL-powered insights: top/bottom products, recent reviews with sentiment
+- Interactive UI: product search, metric selector, min-units filter, light/dark theme
+- Flexible auth for dev: manual token paste or interactive token helper; MSAL optional
+- Mock mode: if no endpoint is set, the dashboard renders with sample data
+
+Quick start
+1) Generate synthetic data (optional)
+  - python3 data/generator.py
+
+2) Backend (dev token helper)
+  - cd backend
+  - poetry install
+  - poetry run fastapi dev app/main.py --port 8010
+  - Token helper: http://localhost:8010/fabric-token (uses InteractiveBrowserCredential)
+
+3) Frontend
+  - cd frontend
+  - cp .env.example .env
+  - Set VITE_GRAPHQL_ENDPOINT to your Fabric GraphQL endpoint
+  - Set VITE_BACKEND_BASE_URL=http://localhost:8010 (for the token helper link)
+  - npm install
+  - npm run dev
+  - Open http://localhost:5173
+
+Authentication options
+- Manual token (recommended for quick dev):
+  - Click the ⚙ gear in the dashboard header.
+  - Open token helper, sign in, copy access_token, paste into the textbox, Save Token, then reload.
+- MSAL (browser):
+  - Set VITE_AAD_CLIENT_ID (and optional VITE_AAD_TENANT_ID/AUTHORITY) to enable in-browser sign-in.
+
+Fabric setup summary
+Follow fabric/RUNBOOK.md to provision:
+- Bronze Lakehouse (RetailSalesLakehouse)
+- Silver (SalesSilver) and Gold (SalesGold) Warehouses
+- UDFs: remove_missing_values, compute_sentiment
+- Notebook: clean_and_ingest_reviews
+- Data Pipeline: RetailReviewsPipeline
+- Fabric API for GraphQL: queries for topProducts, bottomProducts, productReviewSentiments
+
+Troubleshooting
+- 403 on GraphQL: ensure you’re using a valid Fabric/Power BI token with scope https://analysis.windows.net/powerbi/api/user_impersonation and that the signed-in user has access to the workspace/API.
+- Query arguments: some Fabric endpoints return connection shapes (e.g., topProducts.items). The frontend normalizes snake_case to camelCase and handles connection items.
+- Dev warnings from Recharts about defaultProps are harmless in dev and won’t impact production.
+
+License
+MIT (sample code); review and adapt for your org’s policies.
