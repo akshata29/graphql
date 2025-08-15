@@ -1,0 +1,501 @@
+review_id,product_id,product_name,comment,created_at,customer_id
+R-00001,P-011,Camping Stool,As expected,2025-05-13,C-01509
+R-00002,P-002,Hiking Backpack,Poor quality,2025-06-29,C-00066
+R-00003,P-001,Trail Boots,Would buy again,2025-04-18,C-00408
+R-00004,P-012,Water Filter,As expected,2025-06-11,C-00570
+R-00005,P-001,Trail Boots,Great value,2025-05-28,C-00319
+R-00006,P-004,Insulated Bottle,Excellent quality,2025-06-02,C-00736
+R-00007,P-006,Sleeping Bag,Would not recommend,2025-06-12,C-00256
+R-00008,P-007,Headlamp,,2025-05-22,C-01267
+R-00009,P-006,Sleeping Bag,Average,2025-07-08,C-01584
+R-00010,P-005,Camping Tent,Did not work,2025-04-27,C-00570
+R-00011,P-008,Portable Stove,Exceeded expectations,2025-05-30,C-01373
+R-00012,P-005,Camping Tent,Average,2025-07-01,C-00351
+R-00013,P-009,Climbing Rope,Great value,2025-05-19,C-01410
+R-00014,P-009,Climbing Rope,Works perfectly,2025-07-23,C-00470
+R-00015,P-001,Trail Boots,Excellent quality,2025-05-12,C-01795
+R-00016,P-012,Water Filter,Decent for the price,2025-08-06,C-00940
+R-00017,P-003,Trekking Poles,Would buy again,2025-06-22,C-01530
+R-00018,P-010,Rain Poncho,Okay product,2025-05-13,C-01044
+R-00019,P-008,Portable Stove,Excellent quality,2025-05-04,C-00328
+R-00020,P-011,Camping Stool,Great value,2025-06-30,C-01084
+R-00021,P-005,Camping Tent,Poor quality,2025-07-12,C-00235
+R-00022,P-011,Camping Stool,Did not work,2025-07-06,C-00229
+R-00023,P-005,Camping Tent,Okay product,2025-06-18,C-01040
+R-00024,P-002,Hiking Backpack,Highly recommend,2025-06-18,C-00408
+R-00025,P-003,Trekking Poles,Works perfectly,2025-08-11,C-01882
+R-00026,P-001,Trail Boots,Average,2025-08-11,C-01800
+R-00027,P-005,Camping Tent,Would buy again,2025-04-25,C-01499
+R-00028,P-008,Portable Stove,Too expensive,2025-07-22,C-00263
+R-00029,P-011,Camping Stool,Okay product,2025-06-21,C-00867
+R-00030,P-004,Insulated Bottle,Would not recommend,2025-05-11,C-00639
+R-00031,P-007,Headlamp,Decent for the price,2025-08-08,C-00925
+R-00032,P-002,Hiking Backpack,Excellent quality,2025-06-29,C-00472
+R-00033,P-010,Rain Poncho,Highly recommend,2025-04-22,C-00139
+R-00034,P-001,Trail Boots,Very comfortable,2025-05-20,C-00995
+R-00035,P-004,Insulated Bottle,Nothing special,2025-06-27,C-00498
+R-00036,P-008,Portable Stove,Excellent quality,2025-07-08,C-00726
+R-00037,P-007,Headlamp,Poor quality,2025-07-10,C-01324
+R-00038,P-002,Hiking Backpack,,2025-07-17,C-01640
+R-00039,P-002,Hiking Backpack,Great value,2025-05-02,C-00376
+R-00040,P-005,Camping Tent,Poor quality,2025-06-10,C-00201
+R-00041,P-001,Trail Boots,Average,2025-04-26,C-00341
+R-00042,P-007,Headlamp,Great value,2025-08-08,C-00338
+R-00043,P-007,Headlamp,,2025-06-03,C-01898
+R-00044,P-008,Portable Stove,Nothing special,2025-07-09,C-00997
+R-00045,P-003,Trekking Poles,Excellent quality,2025-06-29,C-01111
+R-00046,P-001,Trail Boots,Would buy again,2025-06-15,C-01883
+R-00047,P-009,Climbing Rope,Poor quality,2025-08-01,C-00141
+R-00048,P-010,Rain Poncho,,2025-08-03,C-00827
+R-00049,P-002,Hiking Backpack,Nothing special,2025-06-30,C-01269
+R-00050,P-002,Hiking Backpack,Nothing special,2025-05-25,C-00419
+R-00051,P-011,Camping Stool,Great value,2025-05-01,C-01322
+R-00052,P-005,Camping Tent,Poor quality,2025-04-16,C-01273
+R-00053,P-010,Rain Poncho,Very comfortable,2025-06-18,C-00272
+R-00054,P-006,Sleeping Bag,Not comfortable,2025-05-21,C-00898
+R-00055,P-009,Climbing Rope,Nothing special,2025-04-16,C-01674
+R-00056,P-009,Climbing Rope,As expected,2025-05-18,C-01823
+R-00057,P-002,Hiking Backpack,Exceeded expectations,2025-07-01,C-01470
+R-00058,P-006,Sleeping Bag,Okay product,2025-06-18,C-00515
+R-00059,P-001,Trail Boots,Exceeded expectations,2025-04-20,C-00684
+R-00060,P-003,Trekking Poles,Highly recommend,2025-06-10,C-01446
+R-00061,P-007,Headlamp,Highly recommend,2025-08-08,C-01118
+R-00062,P-001,Trail Boots,As expected,2025-06-09,C-00086
+R-00063,P-005,Camping Tent,Did not work,2025-04-20,C-00431
+R-00064,P-011,Camping Stool,Works perfectly,2025-06-25,C-01995
+R-00065,P-010,Rain Poncho,Broke quickly,2025-08-03,C-02000
+R-00066,P-003,Trekking Poles,Highly recommend,2025-08-11,C-01603
+R-00067,P-007,Headlamp,Did not work,2025-05-16,C-00327
+R-00068,P-012,Water Filter,Did not work,2025-06-14,C-00409
+R-00069,P-008,Portable Stove,Did not work,2025-05-14,C-00049
+R-00070,P-011,Camping Stool,Works perfectly,2025-04-23,C-00720
+R-00071,P-011,Camping Stool,Nothing special,2025-05-27,C-00237
+R-00072,P-005,Camping Tent,Not comfortable,2025-04-19,C-01222
+R-00073,P-007,Headlamp,Disappointing,2025-07-01,C-00237
+R-00074,P-007,Headlamp,Excellent quality,2025-07-14,C-00004
+R-00075,P-009,Climbing Rope,As expected,2025-05-31,C-00144
+R-00076,P-011,Camping Stool,Average,2025-07-16,C-01039
+R-00077,P-005,Camping Tent,Highly recommend,2025-05-22,C-00261
+R-00078,P-004,Insulated Bottle,Would not recommend,2025-07-19,C-01261
+R-00079,P-010,Rain Poncho,Average,2025-05-23,C-00431
+R-00080,P-007,Headlamp,Okay product,2025-06-13,C-00906
+R-00081,P-011,Camping Stool,As expected,2025-07-08,C-00582
+R-00082,P-009,Climbing Rope,Average,2025-07-28,C-01378
+R-00083,P-005,Camping Tent,Excellent quality,2025-04-20,C-00974
+R-00084,P-010,Rain Poncho,Great value,2025-08-06,C-01179
+R-00085,P-004,Insulated Bottle,Great value,2025-05-16,C-01344
+R-00086,P-012,Water Filter,,2025-07-20,C-01595
+R-00087,P-007,Headlamp,Would not recommend,2025-06-20,C-00103
+R-00088,P-009,Climbing Rope,Disappointing,2025-05-02,C-01368
+R-00089,P-009,Climbing Rope,Decent for the price,2025-07-03,C-01827
+R-00090,P-009,Climbing Rope,Disappointing,2025-08-07,C-01524
+R-00091,P-008,Portable Stove,Did not work,2025-07-05,C-01569
+R-00092,P-009,Climbing Rope,Great value,2025-04-25,C-00586
+R-00093,P-004,Insulated Bottle,Would buy again,2025-04-25,C-00309
+R-00094,P-004,Insulated Bottle,Very comfortable,2025-04-23,C-00835
+R-00095,P-006,Sleeping Bag,Very comfortable,2025-07-30,C-00798
+R-00096,P-010,Rain Poncho,Works perfectly,2025-06-27,C-00977
+R-00097,P-001,Trail Boots,Great value,2025-08-02,C-01103
+R-00098,P-012,Water Filter,Broke quickly,2025-06-16,C-00559
+R-00099,P-007,Headlamp,Highly recommend,2025-07-10,C-01484
+R-00100,P-003,Trekking Poles,Too expensive,2025-06-22,C-01858
+R-00101,P-007,Headlamp,Average,2025-07-06,C-00278
+R-00102,P-008,Portable Stove,Exceeded expectations,2025-05-12,C-00670
+R-00103,P-006,Sleeping Bag,Works perfectly,2025-07-30,C-00517
+R-00104,P-002,Hiking Backpack,Average,2025-05-29,C-01332
+R-00105,P-002,Hiking Backpack,Average,2025-05-16,C-01719
+R-00106,P-001,Trail Boots,Great value,2025-07-09,C-01156
+R-00107,P-004,Insulated Bottle,Exceeded expectations,2025-05-06,C-01244
+R-00108,P-012,Water Filter,Broke quickly,2025-05-24,C-01186
+R-00109,P-001,Trail Boots,Decent for the price,2025-06-05,C-00407
+R-00110,P-002,Hiking Backpack,Broke quickly,2025-04-29,C-01583
+R-00111,P-005,Camping Tent,Average,2025-07-25,C-01603
+R-00112,P-001,Trail Boots,Exceeded expectations,2025-04-23,C-01327
+R-00113,P-006,Sleeping Bag,,2025-06-07,C-00217
+R-00114,P-007,Headlamp,Decent for the price,2025-07-14,C-00892
+R-00115,P-003,Trekking Poles,Not comfortable,2025-07-02,C-01587
+R-00116,P-008,Portable Stove,Too expensive,2025-05-19,C-01745
+R-00117,P-004,Insulated Bottle,Great value,2025-05-16,C-01168
+R-00118,P-010,Rain Poncho,Great value,2025-08-01,C-00373
+R-00119,P-008,Portable Stove,Not comfortable,2025-05-20,C-01437
+R-00120,P-005,Camping Tent,As expected,2025-04-25,C-01475
+R-00121,P-007,Headlamp,Would not recommend,2025-06-14,C-01458
+R-00122,P-008,Portable Stove,Exceeded expectations,2025-05-13,C-01417
+R-00123,P-004,Insulated Bottle,Decent for the price,2025-06-24,C-00705
+R-00124,P-007,Headlamp,Okay product,2025-07-13,C-00555
+R-00125,P-005,Camping Tent,Very comfortable,2025-05-25,C-01522
+R-00126,P-009,Climbing Rope,As expected,2025-05-13,C-00992
+R-00127,P-005,Camping Tent,Too expensive,2025-06-30,C-00206
+R-00128,P-004,Insulated Bottle,Exceeded expectations,2025-04-17,C-01094
+R-00129,P-003,Trekking Poles,Too expensive,2025-05-23,C-01934
+R-00130,P-003,Trekking Poles,Poor quality,2025-08-04,C-01176
+R-00131,P-005,Camping Tent,Very comfortable,2025-04-21,C-01928
+R-00132,P-008,Portable Stove,Great value,2025-04-24,C-01290
+R-00133,P-011,Camping Stool,,2025-05-04,C-01944
+R-00134,P-005,Camping Tent,Would buy again,2025-07-21,C-01242
+R-00135,P-010,Rain Poncho,Would buy again,2025-06-02,C-01861
+R-00136,P-008,Portable Stove,Decent for the price,2025-05-24,C-01272
+R-00137,P-001,Trail Boots,As expected,2025-07-04,C-00542
+R-00138,P-011,Camping Stool,Would buy again,2025-04-24,C-00006
+R-00139,P-007,Headlamp,Okay product,2025-04-19,C-00591
+R-00140,P-012,Water Filter,Poor quality,2025-07-11,C-01893
+R-00141,P-005,Camping Tent,As expected,2025-06-08,C-01116
+R-00142,P-004,Insulated Bottle,Did not work,2025-05-03,C-00123
+R-00143,P-003,Trekking Poles,Nothing special,2025-08-10,C-00900
+R-00144,P-002,Hiking Backpack,Great value,2025-08-13,C-01025
+R-00145,P-009,Climbing Rope,Excellent quality,2025-08-06,C-01505
+R-00146,P-006,Sleeping Bag,Very comfortable,2025-07-10,C-01203
+R-00147,P-001,Trail Boots,Okay product,2025-06-27,C-01563
+R-00148,P-003,Trekking Poles,Okay product,2025-05-08,C-00893
+R-00149,P-011,Camping Stool,Disappointing,2025-05-29,C-00683
+R-00150,P-006,Sleeping Bag,Not comfortable,2025-06-07,C-01015
+R-00151,P-005,Camping Tent,Works perfectly,2025-06-24,C-00932
+R-00152,P-002,Hiking Backpack,Works perfectly,2025-06-05,C-01690
+R-00153,P-001,Trail Boots,Decent for the price,2025-04-21,C-01062
+R-00154,P-006,Sleeping Bag,Decent for the price,2025-07-21,C-00417
+R-00155,P-005,Camping Tent,Disappointing,2025-08-06,C-00993
+R-00156,P-002,Hiking Backpack,,2025-07-04,C-01637
+R-00157,P-004,Insulated Bottle,Excellent quality,2025-06-24,C-00191
+R-00158,P-004,Insulated Bottle,Disappointing,2025-04-30,C-01705
+R-00159,P-003,Trekking Poles,Nothing special,2025-07-14,C-00851
+R-00160,P-008,Portable Stove,Would buy again,2025-05-03,C-00391
+R-00161,P-010,Rain Poncho,Did not work,2025-04-23,C-01583
+R-00162,P-007,Headlamp,Not comfortable,2025-07-29,C-00580
+R-00163,P-012,Water Filter,Decent for the price,2025-08-03,C-00915
+R-00164,P-009,Climbing Rope,Works perfectly,2025-06-23,C-00933
+R-00165,P-006,Sleeping Bag,Broke quickly,2025-06-27,C-00479
+R-00166,P-007,Headlamp,,2025-07-19,C-01445
+R-00167,P-007,Headlamp,As expected,2025-06-17,C-00259
+R-00168,P-009,Climbing Rope,Excellent quality,2025-08-04,C-00205
+R-00169,P-009,Climbing Rope,Very comfortable,2025-06-06,C-01987
+R-00170,P-003,Trekking Poles,,2025-07-24,C-00694
+R-00171,P-010,Rain Poncho,Okay product,2025-08-02,C-01760
+R-00172,P-009,Climbing Rope,Highly recommend,2025-08-06,C-01787
+R-00173,P-009,Climbing Rope,,2025-04-23,C-01293
+R-00174,P-011,Camping Stool,Would not recommend,2025-04-26,C-00202
+R-00175,P-011,Camping Stool,Very comfortable,2025-07-12,C-01851
+R-00176,P-001,Trail Boots,,2025-07-25,C-00601
+R-00177,P-006,Sleeping Bag,Would buy again,2025-06-06,C-01397
+R-00178,P-003,Trekking Poles,Works perfectly,2025-06-02,C-01400
+R-00179,P-004,Insulated Bottle,As expected,2025-06-13,C-00521
+R-00180,P-008,Portable Stove,Works perfectly,2025-06-13,C-01388
+R-00181,P-009,Climbing Rope,Exceeded expectations,2025-06-29,C-01309
+R-00182,P-007,Headlamp,Okay product,2025-05-10,C-01748
+R-00183,P-008,Portable Stove,Exceeded expectations,2025-06-27,C-01433
+R-00184,P-005,Camping Tent,,2025-07-30,C-00811
+R-00185,P-005,Camping Tent,,2025-08-03,C-01594
+R-00186,P-012,Water Filter,Would not recommend,2025-06-17,C-01589
+R-00187,P-004,Insulated Bottle,Highly recommend,2025-05-09,C-00514
+R-00188,P-011,Camping Stool,Would not recommend,2025-07-31,C-01287
+R-00189,P-002,Hiking Backpack,Okay product,2025-07-24,C-00069
+R-00190,P-010,Rain Poncho,Exceeded expectations,2025-05-27,C-00851
+R-00191,P-003,Trekking Poles,Not comfortable,2025-06-21,C-01871
+R-00192,P-005,Camping Tent,Works perfectly,2025-08-13,C-01982
+R-00193,P-005,Camping Tent,Excellent quality,2025-06-13,C-00289
+R-00194,P-004,Insulated Bottle,Decent for the price,2025-08-01,C-00750
+R-00195,P-002,Hiking Backpack,Would buy again,2025-04-30,C-00755
+R-00196,P-011,Camping Stool,Great value,2025-07-29,C-01926
+R-00197,P-006,Sleeping Bag,Excellent quality,2025-07-03,C-00672
+R-00198,P-010,Rain Poncho,Works perfectly,2025-06-14,C-00619
+R-00199,P-011,Camping Stool,Excellent quality,2025-05-23,C-00238
+R-00200,P-002,Hiking Backpack,Decent for the price,2025-06-12,C-01374
+R-00201,P-012,Water Filter,Nothing special,2025-07-20,C-00317
+R-00202,P-007,Headlamp,Too expensive,2025-06-06,C-00068
+R-00203,P-012,Water Filter,Very comfortable,2025-08-02,C-00204
+R-00204,P-011,Camping Stool,Would not recommend,2025-05-30,C-00816
+R-00205,P-005,Camping Tent,Works perfectly,2025-07-29,C-00188
+R-00206,P-011,Camping Stool,Average,2025-04-21,C-00499
+R-00207,P-003,Trekking Poles,Works perfectly,2025-07-21,C-00425
+R-00208,P-010,Rain Poncho,Not comfortable,2025-07-23,C-01616
+R-00209,P-010,Rain Poncho,,2025-08-02,C-00267
+R-00210,P-009,Climbing Rope,Highly recommend,2025-08-03,C-00270
+R-00211,P-001,Trail Boots,Too expensive,2025-05-26,C-00357
+R-00212,P-005,Camping Tent,,2025-07-18,C-01078
+R-00213,P-002,Hiking Backpack,Okay product,2025-06-19,C-00224
+R-00214,P-008,Portable Stove,Poor quality,2025-07-17,C-01068
+R-00215,P-005,Camping Tent,Poor quality,2025-06-15,C-00874
+R-00216,P-011,Camping Stool,Decent for the price,2025-04-24,C-00660
+R-00217,P-010,Rain Poncho,Would buy again,2025-07-05,C-01124
+R-00218,P-012,Water Filter,Too expensive,2025-05-22,C-01036
+R-00219,P-010,Rain Poncho,Poor quality,2025-08-02,C-01334
+R-00220,P-009,Climbing Rope,Great value,2025-08-06,C-00848
+R-00221,P-006,Sleeping Bag,Highly recommend,2025-04-27,C-00875
+R-00222,P-006,Sleeping Bag,Very comfortable,2025-07-11,C-00138
+R-00223,P-002,Hiking Backpack,Excellent quality,2025-07-20,C-00764
+R-00224,P-003,Trekking Poles,Nothing special,2025-06-25,C-01373
+R-00225,P-002,Hiking Backpack,Did not work,2025-06-09,C-00106
+R-00226,P-005,Camping Tent,Would buy again,2025-06-18,C-00317
+R-00227,P-011,Camping Stool,Not comfortable,2025-08-01,C-00753
+R-00228,P-002,Hiking Backpack,Decent for the price,2025-08-01,C-01996
+R-00229,P-010,Rain Poncho,Average,2025-07-01,C-01699
+R-00230,P-012,Water Filter,Highly recommend,2025-07-21,C-01888
+R-00231,P-006,Sleeping Bag,Very comfortable,2025-06-26,C-00821
+R-00232,P-002,Hiking Backpack,Average,2025-04-27,C-01087
+R-00233,P-004,Insulated Bottle,As expected,2025-06-01,C-01478
+R-00234,P-006,Sleeping Bag,Average,2025-08-06,C-00319
+R-00235,P-003,Trekking Poles,Excellent quality,2025-05-19,C-01356
+R-00236,P-007,Headlamp,Exceeded expectations,2025-05-12,C-00234
+R-00237,P-006,Sleeping Bag,Highly recommend,2025-06-29,C-01080
+R-00238,P-011,Camping Stool,Would buy again,2025-04-22,C-00419
+R-00239,P-005,Camping Tent,Did not work,2025-05-17,C-00672
+R-00240,P-002,Hiking Backpack,,2025-07-19,C-00360
+R-00241,P-003,Trekking Poles,Nothing special,2025-06-25,C-01652
+R-00242,P-006,Sleeping Bag,,2025-08-04,C-00087
+R-00243,P-007,Headlamp,,2025-08-10,C-01766
+R-00244,P-006,Sleeping Bag,Decent for the price,2025-05-22,C-00830
+R-00245,P-001,Trail Boots,Would buy again,2025-06-13,C-01884
+R-00246,P-006,Sleeping Bag,Broke quickly,2025-06-09,C-00821
+R-00247,P-009,Climbing Rope,,2025-08-04,C-01528
+R-00248,P-006,Sleeping Bag,Poor quality,2025-06-19,C-00234
+R-00249,P-009,Climbing Rope,Not comfortable,2025-05-30,C-01963
+R-00250,P-011,Camping Stool,Very comfortable,2025-05-17,C-00356
+R-00251,P-010,Rain Poncho,Poor quality,2025-05-07,C-01012
+R-00252,P-008,Portable Stove,Disappointing,2025-07-11,C-01317
+R-00253,P-011,Camping Stool,Highly recommend,2025-05-25,C-00901
+R-00254,P-002,Hiking Backpack,Okay product,2025-06-29,C-00721
+R-00255,P-009,Climbing Rope,,2025-06-13,C-00078
+R-00256,P-001,Trail Boots,Highly recommend,2025-08-03,C-01260
+R-00257,P-010,Rain Poncho,Nothing special,2025-07-26,C-01835
+R-00258,P-001,Trail Boots,Would not recommend,2025-05-09,C-01240
+R-00259,P-008,Portable Stove,Disappointing,2025-04-28,C-01463
+R-00260,P-002,Hiking Backpack,Very comfortable,2025-07-14,C-00900
+R-00261,P-009,Climbing Rope,Exceeded expectations,2025-08-10,C-00794
+R-00262,P-007,Headlamp,Average,2025-07-25,C-01326
+R-00263,P-006,Sleeping Bag,,2025-04-27,C-01390
+R-00264,P-007,Headlamp,Nothing special,2025-08-04,C-00683
+R-00265,P-002,Hiking Backpack,Exceeded expectations,2025-05-24,C-01431
+R-00266,P-011,Camping Stool,Average,2025-05-24,C-00772
+R-00267,P-011,Camping Stool,Would not recommend,2025-07-14,C-01404
+R-00268,P-009,Climbing Rope,Nothing special,2025-05-31,C-00743
+R-00269,P-005,Camping Tent,Works perfectly,2025-06-16,C-00464
+R-00270,P-003,Trekking Poles,Works perfectly,2025-04-27,C-01579
+R-00271,P-009,Climbing Rope,Poor quality,2025-07-08,C-01795
+R-00272,P-010,Rain Poncho,Very comfortable,2025-05-09,C-01580
+R-00273,P-010,Rain Poncho,Great value,2025-04-20,C-00747
+R-00274,P-011,Camping Stool,Too expensive,2025-05-22,C-01606
+R-00275,P-008,Portable Stove,Works perfectly,2025-07-24,C-01852
+R-00276,P-004,Insulated Bottle,Disappointing,2025-06-13,C-01594
+R-00277,P-007,Headlamp,Very comfortable,2025-07-28,C-01641
+R-00278,P-010,Rain Poncho,Highly recommend,2025-06-15,C-01136
+R-00279,P-002,Hiking Backpack,Average,2025-05-21,C-01563
+R-00280,P-003,Trekking Poles,Broke quickly,2025-07-30,C-00188
+R-00281,P-004,Insulated Bottle,Poor quality,2025-06-07,C-00812
+R-00282,P-009,Climbing Rope,Excellent quality,2025-06-01,C-00058
+R-00283,P-006,Sleeping Bag,Would not recommend,2025-05-27,C-00282
+R-00284,P-001,Trail Boots,Would not recommend,2025-07-30,C-01555
+R-00285,P-012,Water Filter,Average,2025-04-17,C-00442
+R-00286,P-003,Trekking Poles,Nothing special,2025-06-08,C-01590
+R-00287,P-005,Camping Tent,Very comfortable,2025-06-07,C-01626
+R-00288,P-010,Rain Poncho,Great value,2025-06-30,C-00034
+R-00289,P-011,Camping Stool,Very comfortable,2025-05-22,C-00004
+R-00290,P-010,Rain Poncho,As expected,2025-07-09,C-00176
+R-00291,P-009,Climbing Rope,Would buy again,2025-06-23,C-01611
+R-00292,P-009,Climbing Rope,Great value,2025-04-20,C-00793
+R-00293,P-006,Sleeping Bag,Works perfectly,2025-04-23,C-00494
+R-00294,P-012,Water Filter,Would buy again,2025-07-18,C-00274
+R-00295,P-001,Trail Boots,Highly recommend,2025-05-07,C-00952
+R-00296,P-012,Water Filter,Very comfortable,2025-04-24,C-01590
+R-00297,P-008,Portable Stove,,2025-05-10,C-01621
+R-00298,P-004,Insulated Bottle,Exceeded expectations,2025-06-19,C-01670
+R-00299,P-009,Climbing Rope,Highly recommend,2025-05-09,C-00732
+R-00300,P-001,Trail Boots,Excellent quality,2025-07-26,C-00895
+R-00301,P-007,Headlamp,Disappointing,2025-05-28,C-01017
+R-00302,P-012,Water Filter,Too expensive,2025-05-19,C-01490
+R-00303,P-007,Headlamp,,2025-07-01,C-01118
+R-00304,P-005,Camping Tent,Highly recommend,2025-05-22,C-00914
+R-00305,P-010,Rain Poncho,Great value,2025-05-29,C-00087
+R-00306,P-012,Water Filter,Great value,2025-05-20,C-01621
+R-00307,P-001,Trail Boots,,2025-07-05,C-00745
+R-00308,P-009,Climbing Rope,Average,2025-05-03,C-01389
+R-00309,P-008,Portable Stove,,2025-04-23,C-01595
+R-00310,P-011,Camping Stool,Would buy again,2025-04-19,C-00315
+R-00311,P-011,Camping Stool,Great value,2025-07-21,C-01176
+R-00312,P-003,Trekking Poles,Highly recommend,2025-05-20,C-01968
+R-00313,P-002,Hiking Backpack,,2025-05-08,C-01061
+R-00314,P-007,Headlamp,Works perfectly,2025-05-19,C-00914
+R-00315,P-004,Insulated Bottle,Great value,2025-05-10,C-00278
+R-00316,P-002,Hiking Backpack,Disappointing,2025-04-26,C-01982
+R-00317,P-006,Sleeping Bag,Nothing special,2025-06-23,C-01826
+R-00318,P-005,Camping Tent,As expected,2025-07-25,C-01042
+R-00319,P-004,Insulated Bottle,Very comfortable,2025-05-15,C-00054
+R-00320,P-006,Sleeping Bag,Works perfectly,2025-06-24,C-01254
+R-00321,P-002,Hiking Backpack,,2025-06-05,C-01473
+R-00322,P-008,Portable Stove,Did not work,2025-06-27,C-00257
+R-00323,P-006,Sleeping Bag,Highly recommend,2025-06-20,C-00263
+R-00324,P-009,Climbing Rope,Very comfortable,2025-06-09,C-01866
+R-00325,P-001,Trail Boots,Okay product,2025-05-06,C-00661
+R-00326,P-012,Water Filter,Too expensive,2025-08-07,C-01733
+R-00327,P-002,Hiking Backpack,Nothing special,2025-05-20,C-01281
+R-00328,P-005,Camping Tent,Highly recommend,2025-05-06,C-01929
+R-00329,P-010,Rain Poncho,Nothing special,2025-05-28,C-00085
+R-00330,P-001,Trail Boots,Did not work,2025-06-27,C-01334
+R-00331,P-004,Insulated Bottle,Highly recommend,2025-04-18,C-01821
+R-00332,P-011,Camping Stool,Okay product,2025-06-15,C-01649
+R-00333,P-011,Camping Stool,Average,2025-05-05,C-00852
+R-00334,P-008,Portable Stove,Very comfortable,2025-05-26,C-00654
+R-00335,P-012,Water Filter,Great value,2025-05-01,C-01055
+R-00336,P-009,Climbing Rope,Excellent quality,2025-05-19,C-00508
+R-00337,P-003,Trekking Poles,Great value,2025-08-03,C-00857
+R-00338,P-004,Insulated Bottle,Did not work,2025-05-26,C-01477
+R-00339,P-006,Sleeping Bag,Would buy again,2025-06-13,C-01801
+R-00340,P-005,Camping Tent,Great value,2025-06-18,C-01980
+R-00341,P-004,Insulated Bottle,Excellent quality,2025-05-21,C-01224
+R-00342,P-011,Camping Stool,Excellent quality,2025-08-01,C-00883
+R-00343,P-003,Trekking Poles,Decent for the price,2025-05-31,C-00821
+R-00344,P-001,Trail Boots,Would buy again,2025-05-21,C-00792
+R-00345,P-009,Climbing Rope,Nothing special,2025-07-11,C-00244
+R-00346,P-003,Trekking Poles,Works perfectly,2025-05-28,C-01923
+R-00347,P-006,Sleeping Bag,Would buy again,2025-06-05,C-00083
+R-00348,P-001,Trail Boots,,2025-07-15,C-01647
+R-00349,P-008,Portable Stove,Would buy again,2025-05-02,C-01908
+R-00350,P-010,Rain Poncho,Would buy again,2025-07-18,C-01216
+R-00351,P-006,Sleeping Bag,Decent for the price,2025-07-14,C-00614
+R-00352,P-008,Portable Stove,Highly recommend,2025-04-29,C-01196
+R-00353,P-005,Camping Tent,Average,2025-06-30,C-00544
+R-00354,P-011,Camping Stool,Too expensive,2025-05-15,C-00106
+R-00355,P-010,Rain Poncho,Nothing special,2025-07-23,C-00303
+R-00356,P-011,Camping Stool,Average,2025-05-09,C-00904
+R-00357,P-006,Sleeping Bag,Very comfortable,2025-06-06,C-01588
+R-00358,P-010,Rain Poncho,Would not recommend,2025-07-17,C-01446
+R-00359,P-003,Trekking Poles,Decent for the price,2025-06-21,C-00643
+R-00360,P-003,Trekking Poles,Nothing special,2025-05-30,C-01582
+R-00361,P-012,Water Filter,Not comfortable,2025-07-02,C-00394
+R-00362,P-004,Insulated Bottle,Exceeded expectations,2025-07-22,C-01444
+R-00363,P-004,Insulated Bottle,Decent for the price,2025-05-29,C-01913
+R-00364,P-012,Water Filter,Highly recommend,2025-06-23,C-01835
+R-00365,P-007,Headlamp,Did not work,2025-05-03,C-00087
+R-00366,P-005,Camping Tent,Great value,2025-07-07,C-01531
+R-00367,P-008,Portable Stove,Not comfortable,2025-08-12,C-01426
+R-00368,P-005,Camping Tent,Nothing special,2025-05-15,C-00104
+R-00369,P-011,Camping Stool,Very comfortable,2025-04-21,C-00847
+R-00370,P-006,Sleeping Bag,Works perfectly,2025-05-02,C-01976
+R-00371,P-009,Climbing Rope,Highly recommend,2025-08-12,C-00978
+R-00372,P-011,Camping Stool,Not comfortable,2025-05-21,C-00122
+R-00373,P-002,Hiking Backpack,Highly recommend,2025-07-16,C-01871
+R-00374,P-003,Trekking Poles,Poor quality,2025-07-31,C-01614
+R-00375,P-008,Portable Stove,Okay product,2025-08-05,C-00019
+R-00376,P-005,Camping Tent,Exceeded expectations,2025-05-21,C-01314
+R-00377,P-009,Climbing Rope,Broke quickly,2025-08-01,C-00959
+R-00378,P-005,Camping Tent,Very comfortable,2025-07-17,C-01328
+R-00379,P-005,Camping Tent,Exceeded expectations,2025-07-25,C-01163
+R-00380,P-011,Camping Stool,Works perfectly,2025-07-05,C-01694
+R-00381,P-007,Headlamp,Highly recommend,2025-04-27,C-00288
+R-00382,P-008,Portable Stove,Exceeded expectations,2025-06-03,C-00915
+R-00383,P-005,Camping Tent,Highly recommend,2025-06-27,C-00536
+R-00384,P-011,Camping Stool,Highly recommend,2025-04-30,C-00629
+R-00385,P-003,Trekking Poles,Okay product,2025-07-12,C-01309
+R-00386,P-005,Camping Tent,Very comfortable,2025-06-15,C-00932
+R-00387,P-012,Water Filter,Highly recommend,2025-06-24,C-01552
+R-00388,P-009,Climbing Rope,Did not work,2025-05-16,C-01546
+R-00389,P-010,Rain Poncho,Great value,2025-06-22,C-00741
+R-00390,P-002,Hiking Backpack,Works perfectly,2025-06-24,C-00415
+R-00391,P-010,Rain Poncho,Works perfectly,2025-06-20,C-00239
+R-00392,P-011,Camping Stool,Average,2025-08-08,C-00913
+R-00393,P-001,Trail Boots,Decent for the price,2025-06-26,C-01145
+R-00394,P-008,Portable Stove,Excellent quality,2025-06-04,C-01673
+R-00395,P-001,Trail Boots,Average,2025-06-08,C-01435
+R-00396,P-002,Hiking Backpack,Excellent quality,2025-08-12,C-00065
+R-00397,P-005,Camping Tent,Did not work,2025-07-07,C-01323
+R-00398,P-007,Headlamp,Disappointing,2025-08-04,C-00770
+R-00399,P-002,Hiking Backpack,Nothing special,2025-05-02,C-01762
+R-00400,P-006,Sleeping Bag,Disappointing,2025-06-21,C-01491
+R-00401,P-004,Insulated Bottle,Not comfortable,2025-06-13,C-01473
+R-00402,P-009,Climbing Rope,Very comfortable,2025-05-16,C-00709
+R-00403,P-003,Trekking Poles,Would not recommend,2025-07-21,C-00066
+R-00404,P-011,Camping Stool,Poor quality,2025-05-15,C-00138
+R-00405,P-002,Hiking Backpack,Highly recommend,2025-07-14,C-00502
+R-00406,P-012,Water Filter,,2025-06-10,C-01106
+R-00407,P-004,Insulated Bottle,Broke quickly,2025-06-18,C-00480
+R-00408,P-012,Water Filter,Okay product,2025-05-15,C-01795
+R-00409,P-003,Trekking Poles,Decent for the price,2025-05-23,C-00125
+R-00410,P-009,Climbing Rope,Broke quickly,2025-07-04,C-00875
+R-00411,P-009,Climbing Rope,Would not recommend,2025-07-09,C-01610
+R-00412,P-009,Climbing Rope,Very comfortable,2025-05-23,C-00377
+R-00413,P-009,Climbing Rope,Not comfortable,2025-08-03,C-00296
+R-00414,P-008,Portable Stove,Decent for the price,2025-06-25,C-00275
+R-00415,P-007,Headlamp,Highly recommend,2025-04-25,C-01735
+R-00416,P-006,Sleeping Bag,As expected,2025-04-21,C-00773
+R-00417,P-011,Camping Stool,Excellent quality,2025-05-09,C-01484
+R-00418,P-011,Camping Stool,Okay product,2025-05-23,C-00434
+R-00419,P-004,Insulated Bottle,Works perfectly,2025-06-15,C-01425
+R-00420,P-010,Rain Poncho,Very comfortable,2025-06-24,C-01589
+R-00421,P-005,Camping Tent,Okay product,2025-05-24,C-00737
+R-00422,P-009,Climbing Rope,Decent for the price,2025-07-21,C-01873
+R-00423,P-004,Insulated Bottle,Would buy again,2025-08-03,C-01519
+R-00424,P-003,Trekking Poles,,2025-06-24,C-01187
+R-00425,P-012,Water Filter,Exceeded expectations,2025-05-14,C-01167
+R-00426,P-004,Insulated Bottle,Okay product,2025-05-17,C-01980
+R-00427,P-012,Water Filter,As expected,2025-07-17,C-00347
+R-00428,P-003,Trekking Poles,Nothing special,2025-07-06,C-01074
+R-00429,P-001,Trail Boots,Works perfectly,2025-07-09,C-01566
+R-00430,P-001,Trail Boots,Broke quickly,2025-04-24,C-00310
+R-00431,P-001,Trail Boots,Average,2025-07-03,C-01366
+R-00432,P-010,Rain Poncho,Average,2025-04-15,C-01130
+R-00433,P-007,Headlamp,,2025-06-22,C-00563
+R-00434,P-009,Climbing Rope,Works perfectly,2025-07-13,C-00882
+R-00435,P-003,Trekking Poles,Very comfortable,2025-05-15,C-01270
+R-00436,P-009,Climbing Rope,Works perfectly,2025-06-04,C-00765
+R-00437,P-007,Headlamp,Highly recommend,2025-05-13,C-01401
+R-00438,P-002,Hiking Backpack,Did not work,2025-04-19,C-00831
+R-00439,P-007,Headlamp,Average,2025-07-13,C-00170
+R-00440,P-008,Portable Stove,Okay product,2025-06-26,C-01833
+R-00441,P-009,Climbing Rope,Works perfectly,2025-07-12,C-00974
+R-00442,P-005,Camping Tent,,2025-04-24,C-01896
+R-00443,P-005,Camping Tent,Average,2025-05-07,C-00033
+R-00444,P-004,Insulated Bottle,Would not recommend,2025-07-29,C-01903
+R-00445,P-002,Hiking Backpack,Nothing special,2025-07-30,C-01387
+R-00446,P-009,Climbing Rope,Broke quickly,2025-07-26,C-01484
+R-00447,P-002,Hiking Backpack,Poor quality,2025-04-27,C-00476
+R-00448,P-002,Hiking Backpack,Too expensive,2025-06-04,C-00061
+R-00449,P-011,Camping Stool,Disappointing,2025-05-14,C-01133
+R-00450,P-007,Headlamp,Decent for the price,2025-04-25,C-00605
+R-00451,P-004,Insulated Bottle,Very comfortable,2025-06-03,C-01606
+R-00452,P-011,Camping Stool,Exceeded expectations,2025-04-28,C-00011
+R-00453,P-005,Camping Tent,Poor quality,2025-05-01,C-00384
+R-00454,P-007,Headlamp,Decent for the price,2025-04-28,C-00184
+R-00455,P-006,Sleeping Bag,Okay product,2025-08-03,C-00026
+R-00456,P-005,Camping Tent,Would not recommend,2025-08-08,C-01854
+R-00457,P-004,Insulated Bottle,Great value,2025-05-06,C-00551
+R-00458,P-005,Camping Tent,Very comfortable,2025-06-09,C-00863
+R-00459,P-005,Camping Tent,Exceeded expectations,2025-08-13,C-01477
+R-00460,P-011,Camping Stool,Decent for the price,2025-04-28,C-00624
+R-00461,P-001,Trail Boots,Would buy again,2025-06-02,C-00902
+R-00462,P-006,Sleeping Bag,Would not recommend,2025-06-30,C-00616
+R-00463,P-006,Sleeping Bag,Decent for the price,2025-05-25,C-01976
+R-00464,P-007,Headlamp,Highly recommend,2025-07-05,C-01982
+R-00465,P-010,Rain Poncho,Exceeded expectations,2025-07-28,C-00748
+R-00466,P-002,Hiking Backpack,Would buy again,2025-05-08,C-01573
+R-00467,P-009,Climbing Rope,,2025-07-17,C-01932
+R-00468,P-012,Water Filter,Did not work,2025-07-12,C-01678
+R-00469,P-007,Headlamp,Exceeded expectations,2025-05-15,C-01349
+R-00470,P-003,Trekking Poles,Poor quality,2025-06-11,C-00982
+R-00471,P-010,Rain Poncho,Decent for the price,2025-06-23,C-01620
+R-00472,P-006,Sleeping Bag,Too expensive,2025-07-05,C-00224
+R-00473,P-004,Insulated Bottle,Highly recommend,2025-07-02,C-01154
+R-00474,P-011,Camping Stool,Works perfectly,2025-05-27,C-00217
+R-00475,P-001,Trail Boots,Highly recommend,2025-06-20,C-01189
+R-00476,P-012,Water Filter,Great value,2025-06-13,C-01206
+R-00477,P-012,Water Filter,Excellent quality,2025-06-15,C-00606
+R-00478,P-007,Headlamp,Works perfectly,2025-08-14,C-00291
+R-00479,P-006,Sleeping Bag,As expected,2025-06-20,C-00714
+R-00480,P-008,Portable Stove,Decent for the price,2025-05-25,C-00615
+R-00481,P-001,Trail Boots,Works perfectly,2025-05-28,C-00224
+R-00482,P-011,Camping Stool,Would not recommend,2025-05-16,C-00358
+R-00483,P-009,Climbing Rope,Decent for the price,2025-05-14,C-01290
+R-00484,P-003,Trekking Poles,Decent for the price,2025-04-19,C-01258
+R-00485,P-004,Insulated Bottle,Excellent quality,2025-07-14,C-00422
+R-00486,P-005,Camping Tent,Poor quality,2025-06-27,C-01638
+R-00487,P-009,Climbing Rope,Great value,2025-04-29,C-01374
+R-00488,P-008,Portable Stove,Nothing special,2025-06-03,C-00804
+R-00489,P-010,Rain Poncho,Great value,2025-07-03,C-01667
+R-00490,P-011,Camping Stool,Would buy again,2025-06-29,C-01377
+R-00491,P-003,Trekking Poles,Excellent quality,2025-05-08,C-01421
+R-00492,P-003,Trekking Poles,Very comfortable,2025-06-27,C-00867
+R-00493,P-003,Trekking Poles,As expected,2025-06-25,C-01003
+R-00494,P-005,Camping Tent,Great value,2025-07-03,C-01773
+R-00495,P-006,Sleeping Bag,As expected,2025-07-28,C-01974
+R-00496,P-009,Climbing Rope,Decent for the price,2025-06-08,C-01721
+R-00497,P-008,Portable Stove,Excellent quality,2025-07-25,C-00599
+R-00498,P-001,Trail Boots,As expected,2025-07-23,C-01159
+R-00499,P-012,Water Filter,Nothing special,2025-04-29,C-00234
+R-00500,P-005,Camping Tent,Not comfortable,2025-06-23,C-01557

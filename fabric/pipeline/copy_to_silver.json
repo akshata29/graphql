@@ -1,0 +1,163 @@
+{
+    "name": "copy_to_silver",
+    "objectId": "bce41a63-ff3a-47e3-a5c5-3a3a4fbd5b9d",
+    "properties": {
+        "activities": [
+            {
+                "name": "Copy Review",
+                "type": "Copy",
+                "dependsOn": [],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "typeProperties": {
+                    "source": {
+                        "type": "LakehouseTableSource",
+                        "datasetSettings": {
+                            "annotations": [],
+                            "linkedService": {
+                                "name": "retailbronze",
+                                "properties": {
+                                    "annotations": [],
+                                    "type": "Lakehouse",
+                                    "typeProperties": {
+                                        "workspaceId": "feb2664c-d6fb-4c2e-980c-c3a900f4387f",
+                                        "artifactId": "483bf8db-526e-4533-a04b-6520fa550890",
+                                        "rootFolder": "Tables"
+                                    }
+                                }
+                            },
+                            "type": "LakehouseTable",
+                            "schema": [],
+                            "typeProperties": {
+                                "table": "productreviews"
+                            }
+                        }
+                    },
+                    "sink": {
+                        "type": "DataWarehouseSink",
+                        "preCopyScript": "TRUNCATE TABLE dbo.ProductReviews",
+                        "allowCopyCommand": true,
+                        "disableMetricsCollection": false,
+                        "datasetSettings": {
+                            "annotations": [],
+                            "linkedService": {
+                                "name": "retailsilver",
+                                "properties": {
+                                    "annotations": [],
+                                    "type": "DataWarehouse",
+                                    "typeProperties": {
+                                        "endpoint": "hcepen3ztiqexiuky7mkqxso3i-jrtlf7x32yxezgamyouqb5byp4.datawarehouse.fabric.microsoft.com",
+                                        "artifactId": "aee5c187-33f5-4f04-b1ec-58e21dc49605",
+                                        "workspaceId": "feb2664c-d6fb-4c2e-980c-c3a900f4387f"
+                                    }
+                                }
+                            },
+                            "type": "DataWarehouseTable",
+                            "schema": [],
+                            "typeProperties": {
+                                "schema": "dbo",
+                                "table": "ProductReviews"
+                            }
+                        }
+                    },
+                    "enableStaging": true,
+                    "translator": {
+                        "type": "TabularTranslator",
+                        "typeConversion": true,
+                        "typeConversionSettings": {
+                            "allowDataTruncation": true,
+                            "treatBooleanAsNumber": false
+                        }
+                    }
+                }
+            },
+            {
+                "name": "Copy Sales",
+                "type": "Copy",
+                "dependsOn": [
+                    {
+                        "activity": "Copy Review",
+                        "dependencyConditions": [
+                            "Succeeded"
+                        ]
+                    }
+                ],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "typeProperties": {
+                    "source": {
+                        "type": "LakehouseTableSource",
+                        "datasetSettings": {
+                            "annotations": [],
+                            "linkedService": {
+                                "name": "retailbronze",
+                                "properties": {
+                                    "annotations": [],
+                                    "type": "Lakehouse",
+                                    "typeProperties": {
+                                        "workspaceId": "feb2664c-d6fb-4c2e-980c-c3a900f4387f",
+                                        "artifactId": "483bf8db-526e-4533-a04b-6520fa550890",
+                                        "rootFolder": "Tables"
+                                    }
+                                }
+                            },
+                            "type": "LakehouseTable",
+                            "schema": [],
+                            "typeProperties": {
+                                "table": "sales"
+                            }
+                        }
+                    },
+                    "sink": {
+                        "type": "DataWarehouseSink",
+                        "preCopyScript": "TRUNCATE TABLE dbo.SalesFacts",
+                        "allowCopyCommand": true,
+                        "disableMetricsCollection": false,
+                        "datasetSettings": {
+                            "annotations": [],
+                            "linkedService": {
+                                "name": "retailsilver",
+                                "properties": {
+                                    "annotations": [],
+                                    "type": "DataWarehouse",
+                                    "typeProperties": {
+                                        "endpoint": "hcepen3ztiqexiuky7mkqxso3i-jrtlf7x32yxezgamyouqb5byp4.datawarehouse.fabric.microsoft.com",
+                                        "artifactId": "aee5c187-33f5-4f04-b1ec-58e21dc49605",
+                                        "workspaceId": "feb2664c-d6fb-4c2e-980c-c3a900f4387f"
+                                    }
+                                }
+                            },
+                            "type": "DataWarehouseTable",
+                            "schema": [],
+                            "typeProperties": {
+                                "schema": "dbo",
+                                "table": "SalesFacts"
+                            }
+                        }
+                    },
+                    "enableStaging": true,
+                    "translator": {
+                        "type": "TabularTranslator",
+                        "typeConversion": true,
+                        "typeConversionSettings": {
+                            "allowDataTruncation": true,
+                            "treatBooleanAsNumber": false
+                        }
+                    }
+                }
+            }
+        ],
+        "lastModifiedByObjectId": "91a5dd7e-5b13-41f8-aea1-d7ecaed5760c",
+        "lastPublishTime": "2025-08-15T15:58:57Z"
+    }
+}

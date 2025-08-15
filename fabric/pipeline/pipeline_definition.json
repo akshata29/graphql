@@ -1,0 +1,33 @@
+{
+  "name": "RetailReviewsPipeline",
+  "activities": [
+    {
+      "name": "CopyCSVToLakehouse",
+      "type": "Copy",
+      "enabled": true,
+      "inputs": ["reviews.csv", "sales.csv"],
+      "targetLakehouse": "RetailSalesLakehouse",
+      "targetPaths": ["/landing/reviews.csv", "/landing/sales.csv"]
+    },
+    {
+      "name": "CleanAndIngestNotebook",
+      "type": "Notebook",
+      "enabled": true,
+      "notebookPath": "notebooks/clean_and_ingest_reviews.ipynb",
+      "parameters": {}
+    },
+    {
+      "name": "ComputeSentimentUDF",
+      "type": "Function",
+      "enabled": true,
+      "functionPath": "udf/compute_sentiment.py",
+      "inputs": ["SalesSilver.dbo.ProductReviews"],
+      "output": "SalesGold.dbo.ProductReviewSentiment"
+    }
+  ],
+  "schedule": {
+    "enabled": true,
+    "every": "Day",
+    "at": "02:00"
+  }
+}

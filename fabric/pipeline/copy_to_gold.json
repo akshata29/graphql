@@ -1,0 +1,105 @@
+{
+    "name": "copy_to_gold",
+    "objectId": "e9c10903-d338-46b6-9123-fa14f2c3a9a9",
+    "properties": {
+        "activities": [
+            {
+                "name": "Compute Sentiment",
+                "type": "AzureFunctionActivity",
+                "state": "Inactive",
+                "onInactiveMarkAs": "Succeeded",
+                "dependsOn": [],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "typeProperties": {
+                    "functionName": "compute_sentiment",
+                    "functionSetId": "ae658522-5b54-42d4-86ae-bf10d39df937",
+                    "workspaceId": "feb2664c-d6fb-4c2e-980c-c3a900f4387f"
+                },
+                "externalReferences": {
+                    "connection": "d08f9d81-e444-46ed-a2eb-5d2bddaea48e"
+                }
+            },
+            {
+                "name": "Copy ReviewSentiment",
+                "type": "Copy",
+                "dependsOn": [],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "typeProperties": {
+                    "source": {
+                        "type": "LakehouseTableSource",
+                        "datasetSettings": {
+                            "annotations": [],
+                            "linkedService": {
+                                "name": "retailbronze",
+                                "properties": {
+                                    "annotations": [],
+                                    "type": "Lakehouse",
+                                    "typeProperties": {
+                                        "workspaceId": "feb2664c-d6fb-4c2e-980c-c3a900f4387f",
+                                        "artifactId": "483bf8db-526e-4533-a04b-6520fa550890",
+                                        "rootFolder": "Tables"
+                                    }
+                                }
+                            },
+                            "type": "LakehouseTable",
+                            "schema": [],
+                            "typeProperties": {
+                                "table": "productreviewssentiment"
+                            }
+                        }
+                    },
+                    "sink": {
+                        "type": "DataWarehouseSink",
+                        "preCopyScript": "TRUNCATE TABLE dbo.ProductReviewSentiment",
+                        "allowCopyCommand": true,
+                        "disableMetricsCollection": false,
+                        "datasetSettings": {
+                            "annotations": [],
+                            "linkedService": {
+                                "name": "retailgold",
+                                "properties": {
+                                    "annotations": [],
+                                    "type": "DataWarehouse",
+                                    "typeProperties": {
+                                        "endpoint": "hcepen3ztiqexiuky7mkqxso3i-jrtlf7x32yxezgamyouqb5byp4.datawarehouse.fabric.microsoft.com",
+                                        "artifactId": "2625b2b6-3565-4885-9bc0-a4bfd9e93013",
+                                        "workspaceId": "feb2664c-d6fb-4c2e-980c-c3a900f4387f"
+                                    }
+                                }
+                            },
+                            "type": "DataWarehouseTable",
+                            "schema": [],
+                            "typeProperties": {
+                                "schema": "dbo",
+                                "table": "ProductReviewSentiment"
+                            }
+                        }
+                    },
+                    "enableStaging": true,
+                    "translator": {
+                        "type": "TabularTranslator",
+                        "typeConversion": true,
+                        "typeConversionSettings": {
+                            "allowDataTruncation": true,
+                            "treatBooleanAsNumber": false
+                        }
+                    }
+                }
+            }
+        ],
+        "lastModifiedByObjectId": "91a5dd7e-5b13-41f8-aea1-d7ecaed5760c",
+        "lastPublishTime": "2025-08-15T19:26:57Z"
+    }
+}

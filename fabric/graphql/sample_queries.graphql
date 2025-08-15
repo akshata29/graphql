@@ -1,0 +1,38 @@
+query Top {
+  topProducts(first: 5) {
+     items {
+        product_id
+        product_name
+        totalSales
+        unitsSold
+        avgSentimentScore 
+     }
+  }
+}
+
+query Bottom {
+   bottomProducts(first: 5) {
+      items {
+         product_id
+         product_name
+         totalSales
+         unitsSold
+         avgSentimentScore
+      }
+   }
+}
+
+query Reviews($limit: Int) {
+  productReviewSentiments(first: $limit) {
+     items {
+        review_id
+        product_id
+        product_name
+        comment
+        sentimentScore
+        sentimentLabel
+        created_at
+     }
+  }
+}
+
